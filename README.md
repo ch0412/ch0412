@@ -1,5 +1,6 @@
 <div align="center">
 
+![header](https://capsule-render.vercel.app/api?type=wave&color=auto&height=300&section=header&text=Hi, I'm choeun&fontSize=90)
 # 안녕하세요, ch0412입니다 👋
 
 보안을 공부하는 모바일 개발자입니다
