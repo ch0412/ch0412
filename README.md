@@ -1,13 +1,11 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=choeun's%20GitHub&fontSize=42" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=250&section=header&text=Choeun's%20GitHub&fontSize=42" />
 
 # Hi, I'm Choeun Park 👋
 
 ## About me
-- 🎓 한성대학교 컴퓨터공학과 재학 (2022.03 ~ 2027.02 예정)
-- 🔐 관심 분야: SOC 분석 · 침해사고 대응 · 앱 보안
-- 🛠️ 현재 SafeFam 프로젝트 진행 중
-
-![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ch0412&theme=tokyonight)
+🎓 한성대학교 컴퓨터공학과 재학 (2022.03 ~ 2027.02 예정) <br>
+🔐 관심 분야: SOC 분석 · 침해사고 대응 · 앱 보안 <br>
+🛠️ 현재 SafeFam 프로젝트 진행 중
 
 --- 
 
@@ -34,8 +32,6 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
